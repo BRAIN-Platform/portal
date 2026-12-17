@@ -13,9 +13,12 @@ other conversational model-assisted tasks.
 
 This guide covers the chat interface and managing conversations, the
 prompt-box features (attachments, integrations, and model selection), writing
-effective prompts, and troubleshooting. For programmatic access, see the
-[API guide](api.md); for connecting coding assistants, see the
-[coding agents guide](agents.md).
+effective prompts, and troubleshooting. For generating downloadable Word
+documents and PowerPoint decks in Chat, see
+[Creating Word Documents and PowerPoint Decks in BRAIN Chat](tools.md). For
+programmatic access, see the [API guide](api.md); for connecting coding
+assistants, see the [coding agents guide](agents.md) and the
+[VS Code guide](vscode.md).
 
 > **Access** — BRAIN is available only on the BNL network or through the BNL
 > VPN. Sign in with your Brookhaven Lab account.
@@ -116,8 +119,8 @@ The menu contains:
 
 | Item | Purpose |
 |---|---|
-| **Tools** | Opens a list of tools the model can call (see [Tools](#221-tools)). |
-| **Skills** | Opens a list of skills that give the model task-specific instructions (see [Skills](#222-skills)). |
+| **Tools** | Opens a list of tools the model can call (see [Tools and Skills](#tools-and-skills)). |
+| **Skills** | Opens a list of skills that give the model task-specific instructions (see [Tools and Skills](#tools-and-skills)). |
 | **Web Search** | Lets the model look up information on the web. On by default. |
 | **Image** | Enables image generation, which requires a model that supports it. |
 | **Code Interpreter** | Lets the model run code to calculate or process data and use the result in its answer. On by default. |
@@ -128,33 +131,25 @@ The menu contains:
 > and their defaults depend on how BRAIN is configured and may differ from this
 > guide.
 
-#### 2.2.1 Tools
+#### Tools and Skills
 
-Select **Tools** to see the list, and turn on the ones you need.
+Select **Tools** or **Skills** in the **Integrations** menu to see what is
+currently available and switch on only the items relevant to your task:
 
-![BRAIN Chat Tools list](assets/images/brain-chat-integrations-tools.png)
+- **Tools** let the model perform actions — such as generating downloadable
+  Word (`.docx`) or PowerPoint (`.pptx`) files, or looking up information in a
+  BNL knowledge base.
+- **Skills** give the model task-specific instructions for producing a
+  particular kind of output (for example, **Word Document Creation** or
+  **Powerpoint Deck**) and are typically switched on together with the matching
+  tool.
 
-At the time of writing, the list includes:
-
-- **word document generation** — create Word (`.docx`) documents from the
-  conversation;
-- **PowerPoint Deck Generator** — create PowerPoint (`.pptx`) presentations;
-- **BNL-KB** — look up information in a BNL knowledge base.
-
-After enabling a tool, describe the result you want in your prompt, for
-example: *"Create a one-page Word summary of the points above."*
-
-#### 2.2.2 Skills
-
-Select **Skills** to see the available skills, and turn on only those relevant
-to your task.
-
-![BRAIN Chat Skills list](assets/images/brain-chat-integrations-skills.png)
-
-At the time of writing, the list includes **Powerpoint Deck** and **Word
-Document Creation**. Skills provide the model with guidance on how to produce a
-particular kind of output, and are typically used together with the matching
-tool above.
+After enabling the needed tool (and matching skill, if applicable), describe
+the result you want in your prompt — for example, *"Create a one-page Word
+summary of the points above."* For a step-by-step walkthrough of generating
+Word documents and PowerPoint presentations (including branded `.pptx`
+templates), see
+[Creating Word Documents and PowerPoint Decks in BRAIN Chat](tools.md).
 
 > **Tip** — Enable only what you need. Fewer active integrations make it
 > easier for the model to pick the right one. If a tool is not called or fails,
@@ -279,8 +274,10 @@ images. If the file is large, attach a smaller excerpt.
 ### A tool or skill does not work
 
 Confirm it is switched on in the **Integrations** menu, then state clearly in
-your prompt what output you want. If it still fails, try another model or start
-a new chat.
+your prompt what output you want. For document generation tools, make sure both
+the tool and its matching skill are enabled (see the
+[document tools guide](tools.md#6-troubleshooting)). If it still fails, try
+another model or start a new chat.
 
 ### The response is slow or incomplete
 

@@ -153,10 +153,8 @@ userGuides:
     link: '{link-guides}/agents'
   - icon: toolbox-outline
     label: Tool Guide
-    # description: Word and PowerPoint generation examples
-    # link: '{link-guides}/tools'
-    description: Under development
-    disabled: true
+    description: Generating Word and PowerPoint documents with BRAIN
+    link: '{link-guides}/tools'
 leaderboard:
   heading: LLM Leaderboard
   fullLeaderboard:

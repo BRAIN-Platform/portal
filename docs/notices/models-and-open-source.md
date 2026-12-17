@@ -35,13 +35,67 @@ except where explicitly stated.
 
 | Model | Developer | License |
 |---|---|---|
-| **Gemma 4 26B-A4B** | Google DeepMind | Apache License 2.0 |
+| **Muse-Spark-Open-816B-A42B** | Meta | Muse Model License |
 | **Muse-Glimmer-30B** | Meta | Apache License 2.0 |
+| **Gemma 4 26B-A4B** | Google DeepMind | Apache License 2.0 |
 | **GPT-OSS-120B** | OpenAI | Apache License 2.0 |
 | **Nemotron 3 Super 120B-A12B-BF16** | NVIDIA | NVIDIA Nemotron Open Model License |
 | **Nemotron 3 Ultra 550B-A55B-BF16** | NVIDIA | OpenMDW License Agreement 1.1 |
+| **Nemotron 3.5 Lightning 30B-A3B** | NVIDIA | OpenMDW License Agreement 1.1 |
+| **Inkling 2 Small** | Thinking Machines Lab | Apache License 2.0 |
+| **Ripple-65B Preview** | Ricursive Intelligence | Apache License 2.0 |
 | **FLUX.1 [schnell]** | Black Forest Labs | Apache License 2.0 |
 | **nomic-embed-text** | Nomic AI | Apache License 2.0 |
+
+---
+
+## Muse-Spark-Open-816B-A42B
+
+**Developer:** Meta  
+**License:** Muse Model License (Muse Spark Open, October 15, 2026)  
+**Additional terms:** [Muse Spark Open Usage Policy](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/main/LICENSE.md) (Exhibit A of the license)
+
+**Built with Muse Spark Open**
+
+Any product or service that uses Muse Spark Open, or a derivative of it, must
+prominently display the phrase "Built with Muse Spark Open" in its user
+interface, documentation, website, or settings menu. Derivatives include any AI
+model trained, fine-tuned, distilled, or otherwise improved using Muse Spark
+Open or its outputs.
+
+Muse-Spark-Open-816B-A42B is an open-weight model developed by Meta.
+
+**Copyright**
+
+> Copyright (c) 2026 Meta Platforms, Inc.
+
+**Attribution**
+
+> Muse-Spark-Open-816B-A42B is developed by Meta and licensed under the Muse
+> Model License.
+
+Use of the model is also subject to the Muse Spark Open Usage Policy, which
+forms part of the license.
+
+If the model or derivative materials are redistributed, the copyright notice,
+the Muse Model License, and the Usage Policy must be included.
+
+---
+
+## Muse-Glimmer-30B
+
+**Developer:** Meta  
+**License:** Apache License 2.0  
+**Additional terms:** [Muse Glimmer Usage Policy](https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/USAGE_POLICY.md)
+
+Muse-Glimmer-30B is an open-weight model developed by Meta.
+
+**Attribution**
+
+> Muse-Glimmer-30B is developed by Meta and licensed under the Apache
+> License 2.0.
+
+Use of the model is also subject to the applicable Muse Glimmer usage policy.
 
 ---
 
@@ -62,28 +116,11 @@ license and notice requirements must be preserved.
 
 ---
 
-## Muse-Glimmer-30B
-
-**Developer:** Meta  
-**License:** Apache License 2.0  
-**Additional terms:** Muse Glimmer Usage Policy
-
-Muse-Glimmer-30B is an open-weight model developed by Meta.
-
-**Attribution**
-
-> Muse-Glimmer-30B is developed by Meta and licensed under the Apache
-> License 2.0.
-
-Use of the model is also subject to the applicable Muse Glimmer usage policy.
-
----
-
 ## GPT-OSS-120B
 
 **Developer:** OpenAI  
 **License:** Apache License 2.0  
-**Additional terms:** Applicable GPT-OSS usage policy
+**Additional terms:** [Applicable GPT-OSS usage policy](https://huggingface.co/openai/gpt-oss-120b/blob/main/USAGE_POLICY)
 
 GPT-OSS-120B is an open-weight reasoning model developed by OpenAI.
 
@@ -130,6 +167,63 @@ Agreement, version 1.1.
 
 Redistribution of applicable model materials must preserve the license and
 relevant copyright and origin notices as required by the agreement.
+
+---
+
+## Nemotron 3.5 Lightning 30B-A3B
+
+**Developer:** NVIDIA  
+**License:** OpenMDW License Agreement 1.1
+
+Nemotron 3.5 Lightning is developed by NVIDIA and is governed by the OpenMDW
+License Agreement, version 1.1.
+
+**Attribution**
+
+> Nemotron 3.5 Lightning 30B-A3B is developed by NVIDIA and provided under the
+> OpenMDW License Agreement 1.1.
+
+Redistribution of applicable model materials must preserve the license and
+relevant copyright and origin notices as required by the agreement.
+
+---
+
+## Inkling 2 Small
+
+**Developer:** Thinking Machines Lab  
+**License:** Apache License 2.0  
+**Additional terms:** [Thinking Machines Lab Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/)
+
+Inkling 2 Small is an open-weight multimodal model developed by Thinking
+Machines Lab.
+
+**Attribution**
+
+> Inkling 2 Small is developed by Thinking Machines Lab and licensed under the
+> Apache License 2.0.
+
+Use of the model should also comply with the applicable Thinking Machines Lab
+Model Acceptable Use Policy.
+
+If the model or derivative materials are redistributed, applicable Apache 2.0
+license and notice requirements must be preserved.
+
+---
+
+## Ripple-65B Preview
+
+**Developer:** Ricursive Intelligence  
+**License:** Apache License 2.0
+
+Ripple-65B Preview is an open-weight model developed by Ricursive Intelligence.
+
+**Attribution**
+
+> Ripple-65B Preview is developed by Ricursive Intelligence and licensed under
+> the Apache License 2.0.
+
+If the model or derivative materials are redistributed, applicable Apache 2.0
+license and notice requirements must be preserved.
 
 ---
 
@@ -217,9 +311,10 @@ and serving.
 
 # Trademarks
 
-Google, Google DeepMind, Gemma, Meta, Muse Glimmer, OpenAI, GPT-OSS, NVIDIA,
-Nemotron, Black Forest Labs, FLUX, Open WebUI, LiteLLM, vLLM, and associated
-names and logos may be trademarks or trade names of their respective owners.
+Google, Google DeepMind, Gemma, Meta, Muse Glimmer, Muse Spark, OpenAI, GPT-OSS,
+NVIDIA, Nemotron, Thinking Machines Lab, Inkling, Ricursive Intelligence,
+Ripple, Black Forest Labs, FLUX, Open WebUI, LiteLLM, vLLM, and associated names
+and logos may be trademarks or trade names of their respective owners.
 
 References to these names are solely for the purpose of identifying
 third-party models and software used by this service.
@@ -248,6 +343,6 @@ applicable license or agreement controls.
 For questions regarding software licensing or attribution, contact the BRAIN
 Support team.
 
-*Last reviewed: October 2026*
+*Last reviewed: December 2026*
 
 </div>
