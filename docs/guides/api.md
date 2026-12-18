@@ -22,7 +22,7 @@ see the [coding agents guide](agents.md).
 > **Data handling** — Prompts, inputs, and model outputs remain on BNL
 > infrastructure and are never sent to external model providers.
 
-### BRAIN endpoints
+## BRAIN endpoints
 
 | Resource | URL |
 |---|---|
@@ -34,12 +34,12 @@ see the [coding agents guide](agents.md).
 
 ## 1. Overview & Interactive API Documentation
 
-The BRAIN API Service ([BRAIN Endpoints](#brain-endpoints)) is powered by **LiteLLM**
+The BRAIN API Service ([BRAIN endpoints](#brain-endpoints)) is powered by **LiteLLM**
 and serves an interactive **Swagger UI** when opened in a web browser. Using the
 Swagger UI, you can browse endpoint schemas, inspect query parameters and request
 bodies, and test API calls directly in your browser:
 
-1. Open the **BRAIN API Service URL** ([BRAIN Endpoints](#brain-endpoints))
+1. Open the **BRAIN API Service URL** ([BRAIN endpoints](#brain-endpoints))
    in your browser (while on the BNL network or BNL VPN).
 2. Select **Authorize** at the top right and enter your API key (`Bearer
    <your-brain-api-key>`).
@@ -69,7 +69,7 @@ following core endpoints:
 
 ## 2. Obtain a BRAIN API Key
 
-Generate an API key in the **BRAIN API Key Manager** ([BRAIN Endpoints](#brain-endpoints))
+Generate an API key in the **BRAIN API Key Manager** ([BRAIN endpoints](#brain-endpoints))
 and export it as `BRAIN_API_KEY` in your shell environment. For step-by-step
 setup, verification, and security guidelines, see
 [Obtaining and Configuring a BRAIN API Key](api-key.md).
@@ -518,6 +518,6 @@ Use this as a pre-flight check before making API requests:
 - [ ] Connected to the BNL network (or BNL VPN)
 - [ ] API key generated at the **BRAIN API Key Manager**
 - [ ] `BRAIN_API_KEY` set securely in your shell ([API key guide](api-key.md#2-set-brain_api_key-in-your-shell))
-- [ ] `base_url` configured to the **BRAIN API Service URL** ([BRAIN Endpoints](#brain-endpoints)), with `/v1` appended for OpenAI SDKs
+- [ ] `base_url` configured to the **BRAIN API Service URL** ([BRAIN endpoints](#brain-endpoints)), with `/v1` appended for OpenAI SDKs
 - [ ] Model `id` verified against `GET /v1/models`
 - [ ] Verified important generated code, citations, or scientific claims before use

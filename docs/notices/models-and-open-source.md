@@ -39,8 +39,8 @@ except where explicitly stated.
 | **Muse-Glimmer-30B** | Meta | Apache License 2.0 |
 | **Gemma 4 26B-A4B** | Google DeepMind | Apache License 2.0 |
 | **GPT-OSS-120B** | OpenAI | Apache License 2.0 |
-| **Nemotron 3 Super 120B-A12B-BF16** | NVIDIA | NVIDIA Nemotron Open Model License |
-| **Nemotron 3 Ultra 550B-A55B-BF16** | NVIDIA | OpenMDW License Agreement 1.1 |
+| **Nemotron 3 Super 120B-A12B** | NVIDIA | NVIDIA Nemotron Open Model License |
+| **Nemotron 3 Ultra 550B-A55B** | NVIDIA | OpenMDW License Agreement 1.1 |
 | **Nemotron 3.5 Lightning 30B-A3B** | NVIDIA | OpenMDW License Agreement 1.1 |
 | **Inkling 2 Small** | Thinking Machines Lab | Apache License 2.0 |
 | **Ripple-65B Preview** | Ricursive Intelligence | Apache License 2.0 |
@@ -134,7 +134,7 @@ policies.
 
 ---
 
-## Nemotron 3 Super 120B-A12B-BF16
+## Nemotron 3 Super 120B-A12B
 
 **Developer:** NVIDIA  
 **License:** NVIDIA Nemotron Open Model License
@@ -144,7 +144,7 @@ Nemotron Open Model License.
 
 **Attribution**
 
-> Nemotron 3 Super 120B-A12B-BF16 is developed by NVIDIA and provided under
+> Nemotron 3 Super 120B-A12B is developed by NVIDIA and provided under
 > the NVIDIA Nemotron Open Model License.
 
 When applicable materials are redistributed, required license and notice

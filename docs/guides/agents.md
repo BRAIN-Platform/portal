@@ -23,7 +23,7 @@ Code's built-in Chat panel, inline chat, and Agent mode, see
 [Using BRAIN Models in VS Code Chat](vscode.md). For direct programmatic access
 (such as `curl` or Python scripts), see the [API guide](api.md).
 
-### BRAIN endpoints
+## BRAIN endpoints
 
 | Resource | URL |
 |---|---|
@@ -35,7 +35,7 @@ Code's built-in Chat panel, inline chat, and Agent mode, see
 
 ## 1. Obtain a BRAIN API Key
 
-Generate an API key in the **BRAIN API Key Manager** ([BRAIN Endpoints](#brain-endpoints))
+Generate an API key in the **BRAIN API Key Manager** ([BRAIN endpoints](#brain-endpoints))
 and export it as `BRAIN_API_KEY` in your shell environment. For step-by-step
 setup, verification, and security guidelines, see
 [Obtaining and Configuring a BRAIN API Key](api-key.md).
@@ -134,7 +134,7 @@ claude
 Once inside, verify that BRAIN is active:
 
 - Type `/status` — look for the **Anthropic base URL** line; it should show the
-  **BRAIN API Service URL** ([BRAIN Endpoints](#brain-endpoints)).
+  **BRAIN API Service URL** ([BRAIN endpoints](#brain-endpoints)).
 - Type `/model` — the available models should be the BRAIN models listed in your
   `modelPicker` configuration.
 
