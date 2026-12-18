@@ -87,44 +87,63 @@ about:
     items:
     # Grouped by modality, matching the hosted-models table.
     # `detail` is the provider plus context window in brackets.
-    - group: Text / code
-    # Optional `info` is shown on hover/focus.
-    - name: nemotron-3-ultra-550b
-      detail: NVIDIA (512K context window)
-      info: Highest overall score on our benchmarks, and reasons step by step. 1M-token
-        context window, limited to 512K by available computing resources.
-    - name: nemotron-3-super-120b
-      detail: NVIDIA (up to 1M context window)
-      info: Reasons step by step before answering, which helps on multi-step problems.
-        Efficient to run for a model of its size.
-    - name: gpt-oss-120b
-      detail: OpenAI (up to 131K context window)
-      info: OpenAI's open-weight model. Reasons before answering, with adjustable effort -
-        lower for quick replies, higher for harder problems.
     - group: Text / code / image analysis
+    # Optional `info` is shown on hover/focus.
+    - name: muse-spark-open
+      detail: Meta (up to 1M context window)
+      info: Highest overall score on our benchmarks. Understands both text and images,
+        responds with text or code, and reasons step by step on complex analysis and
+        coding tasks. Products or services using this model must prominently display
+        "Built with Muse Spark Open" (see Models & open source notices).
+    - name: inkling-2-small
+      detail: Thinking Machines Lab (up to 1M context window)
+      info: Understands both text and images, and responds with text or code. Reasons
+        before answering, with adjustable effort for reasoning, coding, and agentic
+        tasks.
     - name: muse-glimmer-30b
-      detail: Meta (131K+ context window)
+      detail: Meta (up to 131K context window)
       info: Understands both text and images, and responds with text or code. Reasons
         step by step before answering.
     - name: gemma-4-26b
       detail: Google (up to 256K context window)
       info: Understands both text and images, and responds with text or code. Reasoning
         can be switched on or off, trading depth for speed.
-    - group: Specialized
-    - name: bnl-nemotron-3
-      detail: NVIDIA Nemotron · grounded in SBMS documentation · chat only
-      info: Answers questions about Brookhaven Lab policies and procedures using the
-        lab's Standards Based Management System (SBMS).
     - group: Image generation
     - name: FLUX.1 [schnell]
-      detail: Black Forest Labs (up to 512 input tokens) · chat only
-      info: Text-to-image model tuned for fast generation. Describe the image you
-        want in the prompt.
+      detail: Black Forest Labs (up to 512 input tokens) · chat (Image toggle)
+      info: Text-to-image model tuned for fast generation. Enable the Image toggle
+        under Integrations in Chat and describe the image you want in the prompt.
     - group: Embedding model
     - name: nomic-embed-text
       detail: Nomic AI
       info: Turns text into vectors so documents can be searched by meaning. Used for
         retrieval and knowledge bases rather than chat.
+    - group: Text / code
+    - name: nemotron-3-ultra-550b
+      detail: NVIDIA (512K context window)
+      info: Top-scoring text-only model on our benchmarks, and reasons step by step.
+        1M-token context window, limited to 512K by available computing resources.
+    - name: nemotron-3-super-120b
+      detail: NVIDIA (up to 1M context window)
+      info: Reasons step by step before answering, which helps on multi-step problems.
+        Efficient to run for a model of its size.
+    - name: nemotron-3.5-lightning
+      detail: NVIDIA (up to 1M context window)
+      info: Fast, lightweight reasoning model built for quick responses, coding, and
+        long-context agentic tasks.
+    - name: gpt-oss-120b
+      detail: OpenAI (up to 131K context window)
+      info: OpenAI's open-weight model. Reasons before answering, with adjustable effort -
+        lower for quick replies, higher for harder problems.
+    - name: ripple-65b-preview
+      detail: Ricursive Intelligence (up to 512K context window)
+      info: Compact dense reasoning model built for coding and agentic tasks, delivering
+        strong performance with fast responses for its size.
+    - group: Specialized
+    - name: bnl-nemotron-3
+      detail: NVIDIA Nemotron · grounded in SBMS documentation · chat only
+      info: Answers questions about Brookhaven Lab policies and procedures using the
+        lab's Standards Based Management System (SBMS).
     # note: Additional details could be referred in this note.
   notices:
     label: Models & open source notices

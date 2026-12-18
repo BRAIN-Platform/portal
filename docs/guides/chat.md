@@ -12,11 +12,13 @@ questions, writing and editing, code assistance, document analysis, and
 other conversational model-assisted tasks.
 
 This guide covers the chat interface and managing conversations, the
-prompt-box features (attachments, integrations, and model selection), writing
-effective prompts, and troubleshooting. For generating downloadable Word
+prompt-box features (attachments, integrations, terminal workspace, and model
+selection), writing effective prompts, and troubleshooting. For running shell
+commands and managing workspace files inside BRAIN Chat, see
+[Using Terminal in BRAIN Chat](terminal.md). For generating downloadable Word
 documents and PowerPoint decks in Chat, see
-[Creating Word Documents and PowerPoint Decks in BRAIN Chat](tools.md). For
-programmatic access, see the [API guide](api.md); for connecting coding
+[Creating Word Documents and PowerPoint Decks in BRAIN Chat](tools.md).
+For programmatic access, see the [API guide](api.md); for connecting coding
 assistants, see the [coding agents guide](agents.md) and the
 [VS Code guide](vscode.md).
 
@@ -27,7 +29,7 @@ assistants, see the [coding agents guide](agents.md) and the
 > and are never sent to external model providers. (Optional features such as
 > Web Search may behave differently; see [Integrations](#22-integrations).)
 
-### BRAIN endpoints
+## BRAIN endpoints
 
 | Resource | URL |
 |---|---|
@@ -40,7 +42,7 @@ assistants, see the [coding agents guide](agents.md) and the
 ## 1. Overview
 
 Go to the BRAIN landing page and select **Start Chatting** (or **Chat** in the
-top navigation), or open the Chat interface ([BRAIN Endpoints](#brain-endpoints))
+top navigation), or open the Chat interface ([BRAIN endpoints](#brain-endpoints))
 directly. After sign-in, the main BRAIN Chat window opens.
 
 BRAIN Chat is based on [Open WebUI](https://openwebui.com), an open-source chat
@@ -60,7 +62,7 @@ The interface has three main areas:
   model. Its controls are described in [Prompt Box](#2-prompt-box).
 - **Model selector** — at the right of the prompt box; shows the active model
   and lets you switch to another model available in BRAIN (see
-  [Model Selection](#23-model-selection)).
+  [Model Selection](#24-model-selection)).
 
 Start a new chat when you change to an unrelated task. This keeps the
 conversation context focused and reduces the chance that earlier discussion
@@ -85,7 +87,8 @@ the service is updated.
 
 Everything you can add to a request is controlled from the prompt box: the
 **+** button for attachments, the **Integrations** button for tools and skills,
-and the model selector at the right. Voice input is also available.
+the **Terminal** button for attaching a Linux workspace, and the model selector
+at the right. Voice input is also available.
 
 ### 2.1 Attachments
 
@@ -96,7 +99,7 @@ about its contents.
 
 For long or complex documents, be explicit about the desired output and scope.
 Image analysis requires a vision-capable model (see
-[Model Selection](#23-model-selection)). Supported file types and size limits
+[Model Selection](#24-model-selection)). Supported file types and size limits
 may vary; if an upload is rejected, try a different format such as plain text
 or PDF.
 
@@ -107,8 +110,8 @@ or PDF.
 
 ### 2.2 Integrations
 
-Select the **Integrations** button (the four-diamond icon, left of the model
-selector) to extend what the model can do in the current chat. **Web Search**
+Select the **Integrations** button (the four-diamond icon to the right of
+**+**) to extend what the model can do in the current chat. **Web Search**
 and **Code Interpreter** are on by default; tools, skills, and **Image** are
 off until you switch them on. Toggles apply to the current chat and can be
 changed at any time.
@@ -155,7 +158,21 @@ templates), see
 > easier for the model to pick the right one. If a tool is not called or fails,
 > try a different model or rephrase the request.
 
-### 2.3 Model Selection
+### 2.3 Terminal
+
+Select the **Terminal** button (the cloud icon in the prompt box, to the right
+of **Integrations** and the active **Web Search** / **Code Interpreter**
+toggles) to connect the chat to an **Open Terminal** Linux
+workspace (such as `terminalA`). Unlike **Code Interpreter**, which runs
+self-contained Python snippets in an ephemeral sandbox, Terminal provides a
+persistent Linux environment with a side-by-side **Files** browser, inline file
+previews, and an interactive shell where the model can execute commands,
+install packages, and work across multi-file projects.
+
+For a full walkthrough of the Terminal interface, file management, and model
+recommendations, see [Using Terminal in BRAIN Chat](terminal.md).
+
+### 2.4 Model Selection
 
 Select the model name at the right of the prompt box to open the model list.
 You can type in the **Search a model** field to filter it, and use **Set as
@@ -304,7 +321,7 @@ Use this as a pre-flight check before starting a chat:
 - [ ] Connected to the BNL network (or VPN)
 - [ ] Signed in with your Brookhaven Lab account
 - [ ] Selected an appropriate model
-- [ ] Reviewed which integrations (Web Search, Code Interpreter, tools) are on
+- [ ] Reviewed which integrations (Web Search, Code Interpreter, tools) or Terminal workspace are on
 - [ ] Included the context or files needed for the task
 - [ ] Specified the desired output when the task is nontrivial
 - [ ] Verified important technical or scientific results before use

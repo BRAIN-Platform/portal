@@ -6,9 +6,9 @@ description: Turn on the Word and PowerPoint tools in the BRAIN Chat Interface a
 # Creating Word Documents and PowerPoint Decks in BRAIN Chat
 
 **BRAIN — BRookhAven INference** provides access to open-weight large language
-models hosted on-site at Brookhaven National Laboratory. The BRAIN **Chat
-Interface** includes two document tools that turn a conversation into a file
-you can download and edit:
+models hosted on-site at Brookhaven National Laboratory. This guide covers two
+document tools in the BRAIN **Chat Interface** that turn a conversation into a
+file you can download and edit:
 
 - **Word document generation** — builds a `.docx` report, summary, or memo with
   headings, bullet lists, and tables.
@@ -32,12 +32,13 @@ the [coding agents guide](agents.md) and the [VS Code guide](vscode.md).
 > (Optional features such as Web Search may send queries to an external search
 > service; see [Turn On the Tools and Skills](#2-turn-on-the-tools-and-skills).)
 
-### BRAIN endpoints
+## BRAIN endpoints
 
 | Resource | URL |
 |---|---|
 | Chat Interface | [`https://chat.brain.bnl.gov`](https://chat.brain.bnl.gov) |
-| BRAIN Portal (guides, leaderboard, model details) | [`https://brain.bnl.gov`](https://brain.bnl.gov) |
+| API Service | [`https://api.brain.bnl.gov`](https://api.brain.bnl.gov) |
+| API Key Manager | [`https://api.brain.bnl.gov/km/`](https://api.brain.bnl.gov/km/) |
 
 ---
 
@@ -45,13 +46,13 @@ the [coding agents guide](agents.md) and the [VS Code guide](vscode.md).
 
 Make sure you have the following before using the document tools:
 
-- **Access to the BNL network** — Connect on-site (wired) or through the **BNL
-  VPN**.
+- **Access to the BNL network** — Connect on-site or through the **BNL VPN**.
 - **A Brookhaven Lab account** — Sign in to the **Chat Interface**
   ([BRAIN endpoints](#brain-endpoints)). No API key is needed.
 - **Source material for the file** — The tools build files from what is in the
-  conversation: your prompt, files you attach, folder knowledge, and web search
-  results. Gather this before you ask for a document or deck.
+  conversation: your prompt, files you attach, folder knowledge (files saved in
+  an Open WebUI chat folder), and web search results. Gather this before you
+  ask for a document or deck.
 - **(Optional) A `.pptx` template** — Needed only if you want a branded deck
   (for example, a BNL or group template). **Use `.pptx` for the branded
   template; `.potx` files are not supported.**
@@ -99,8 +100,8 @@ each are active: **1** and **1** for Word only, **2** and **2** for both.
 ## 3. Create a Word Document
 
 1. Put the content you need into the chat first — attach files, work inside a
-   folder with knowledge, or ask questions until the answers you want are on
-   screen.
+   chat folder with saved knowledge files, or ask questions until the answers
+   you want are on screen.
 2. Ask for the document in plain language. Say what it should cover and which
    structure you want (sections, decisions, tables). For example:
 
@@ -189,7 +190,7 @@ each time you want a branded deck.
 | No **Download** link in the reply | The model rewrote the link as plain text | Expand **View Result from create_…** to find the file, or regenerate the reply. |
 | Deck is unbranded even though you have a template | The template was not attached to the same message as the request | Attach the `.pptx` template and send the deck request together. |
 | Document contains outdated or wrong facts | The content in the chat was incorrect, or web results were not checked | Correct the content in the chat, check web answers against their sources, then ask for the file again. |
-| Request times out or the page does not load | Not connected to the BNL network | Connect to the **BNL VPN** or a wired BNL connection. |
+| Request times out or the page does not load | Not connected to the BNL network | Connect to the **BNL network** or **BNL VPN**. |
 
 ---
 

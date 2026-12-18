@@ -12,7 +12,7 @@ Codex CLI, and OpenCode) to models hosted at Brookhaven National Laboratory.
 > **Access** — BRAIN is available only on the BNL network or through the BNL
 > VPN. Sign in with your Brookhaven Lab account to manage API keys.
 
-### BRAIN API endpoints
+## BRAIN API endpoints
 
 | Resource | URL |
 |---|---|

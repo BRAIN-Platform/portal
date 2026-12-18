@@ -22,7 +22,7 @@ conversations, see the [chat guide](chat.md).
 > **Data handling** — Prompts, code context, and model outputs sent to BRAIN
 > remain on BNL infrastructure and are never sent to external model providers.
 
-### BRAIN endpoints
+## BRAIN endpoints
 
 | Resource | URL |
 |---|---|
